@@ -6,7 +6,9 @@ console.log(`Olá ${nome}`);
 
 alert(`Bem-vindo, ${nome} !`);
 
-let idade = parseInt(prompt('Digite sua idade:'));
+let num1 = parseInt(prompt('Digite um número:'));
 // let idadeInt = parseInt(idade);
 // idade = parseInt(idade);
-alert(`Legal, você ter´${idade + 25}`)
+let num2 = parseInt(prompt('Digite outroz número:'));
+
+alert(`A soma dos dois números são ${num1 + num2}`)
